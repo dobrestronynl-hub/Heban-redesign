@@ -1,0 +1,26 @@
+[
+  {
+    "viewport": "1440x1000",
+    "hotspots": 17,
+    "overflow": false,
+    "js_errors": [],
+    "tests": "point navigation, PL/NL, clean, compare, audit, detail modal, color selection, form simulation",
+    "external_photos": "blocked in test environment; fallback tested"
+  },
+  {
+    "viewport": "390x844",
+    "hotspots": 17,
+    "overflow": false,
+    "js_errors": [],
+    "tests": "point navigation, PL/NL, clean, compare, audit, detail modal, color selection, form simulation, mobile navigation",
+    "external_photos": "blocked in test environment; fallback tested"
+  },
+  {
+    "viewport": "320x700",
+    "hotspots": 17,
+    "overflow": false,
+    "js_errors": [],
+    "tests": "point navigation, PL/NL, clean, compare, audit, detail modal, color selection, form simulation, mobile navigation",
+    "external_photos": "blocked in test environment; fallback tested"
+  }
+]
