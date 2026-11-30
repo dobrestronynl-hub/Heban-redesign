@@ -1,9 +1,9 @@
 {
   "status": "static_validation_only",
-  "notes": "Previous Chromium results are preserved in Git history. New version has not yet been rerun in a real browser. Run scripts/test-demo.py for full responsive and functional tests.",
+  "notes": "Motion-v3: CSS and JS source validated; visual browser testing and Pages deployment not confirmed. Previous browser results remain in Git history.",
   "checks": {
-    "home": "10 internal service links; no presentation UI",
-    "motion": "entrance timings increased; reduced-motion override retained",
-    "form": "local simulation; no sending or storage"
+    "home": "no hotspots or presentation UI; 10 service links retained",
+    "motion": "3.2s hero copy, 4.2s viewport-triggered hero image, 3.4s sections, 3.8s section images, 5.2s roof; reduced-motion override retained",
+    "cache": "versioned CSS and JS references"
   }
 }

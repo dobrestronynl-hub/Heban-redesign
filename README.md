@@ -1,6 +1,6 @@
 # HEBAN – wizualizacja dla klienta
 
-Statyczna, responsywna makieta nowej strony HEBAN w języku holenderskim, przygotowana przez DobreStrony.nl. Strona główna i 10 podstron usługowych/produktowych korzystają z oryginalnego logo, autorskich ikon i wspólnego arkusza CSS. Bez panelu prezentacyjnego i hotspotów. Przejścia do usług prowadzą bezpośrednio do podstron. Animacje wejścia ok. 1,55–2,6 s; respektują prefers-reduced-motion.
+Statyczna, responsywna makieta nowej strony HEBAN w języku holenderskim, przygotowana przez DobreStrony.nl. Strona główna i 10 podstron usługowych/produktowych korzystają z oryginalnego logo, autorskich ikon i wspólnego arkusza CSS. Bez panelu prezentacyjnego i hotspotów. Przejścia do usług prowadzą bezpośrednio do podstron. Animacje wejścia: tekst hero 3,2 s (kolejno), fotografia 4,2 s po wejściu w pole widzenia, sekcje 3,4 s, zdjęcia sekcji 3,8 s, linia dachu 5,2 s. Zrównoważona krzywa ruchu i obsługa prefers-reduced-motion.
 
 ## Podgląd
 
