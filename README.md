@@ -1,35 +1,17 @@
-# HEBAN — redesign concept
+# HEBAN – wizualizacja dla klienta
 
-Niezależne, statyczne demo sprzedażowe DobreStrony.nl, bez ingerencji w produkcyjne heban.nl.
+Statyczna, responsywna makieta nowej strony HEBAN w języku holenderskim, przygotowana przez DobreStrony.nl. Strona główna i 10 podstron usługowych/produktowych korzystają z oryginalnego logo, autorskich ikon i wspólnego arkusza CSS. Bez panelu prezentacyjnego i hotspotów. Przejścia do usług prowadzą bezpośrednio do podstron. Animacje wejścia ok. 1,55–2,6 s; respektują prefers-reduced-motion.
 
-## Uruchomienie
+## Podgląd
 
-Otwórz `index.html` w przeglądarce albo uruchom lokalny serwer `python -m http.server 8000`. Wersja demo nie ma zależności npm ani back-endu. Zdjęcia są odwołaniami do materiałów publikowanych na obecnej stronie Heban i mogą wymagać połączenia z internetem. Nie są przedstawiane jako zweryfikowane realizacje. Logo jest roboczą interpretacją obecnego znaku. Przed publikacją produkcyjną uzgodnić prawa do zdjęć, podmienić stocki na zdjęcia rzeczywistych prac, zatwierdzić logo i skompresować media lokalnie. 
+https://dobrestronynl-hub.github.io/Heban-redesign/
 
-## Funkcjonalności
+GitHub Pages: gałąź main, katalog / (root). Lokalnie: python -m http.server 8000, następnie http://localhost:8000.
 
-- 17 klikalnych Hot Points z treścią PL/NL, lista zmian i widok czysty.
-- Porównanie z obecną stroną (link do oryginału, opis zmian).
-- 10 podstron przykładowych usług i produktów oraz ich interaktywne podglądy.
-- Audyt techniczny (obserwacje potwierdzone odrębnie od hipotez i celów).
-- Formularz lokalny: walidacja, preselekt usługi, opcjonalne zdjęcia. Nie wysyła ani nie zapisuje danych.
-- Brak analityki i cookies w demie. Wszystkie strony demo posiadają meta robots noindex,nofollow. Nie jest to ostateczna implementacja WordPress.
+Wszystkie strony zachowują noindex,nofollow. Formularz ma wyłącznie funkcję demonstracyjną i nie wysyła ani nie zapisuje danych. Zdjęcia pochodzą z odwołań do istniejącej witryny HEBAN; dostępność i prawa do zdjęć trzeba potwierdzić przed wdrożeniem produkcyjnym. Zdjęcia ilustracyjne nie są przedstawiane jako potwierdzone realizacje.
 
-## GitHub Pages
+## Testy i audyt
 
-1. Utwórz nowe publiczne repozytorium `heban-redesign` na koncie `dobrestronynl-hub` (publiczny kod i demo oznaczają publiczny dostęp; jeśli ma być prywatne, wybierz prywatne repozytorium i odpowiednią usługę podglądu).
-2. Rozpakuj archiwum, prześlij **zawartość** folderu do głównego katalogu repozytorium w gałęzi `main`.
-3. W Settings → Pages wybierz Deploy from a branch, `main`, `/(root)` i Save.
-4. Po zakończeniu publikacji sprawdź adres pokazywany przez GitHub Pages. Nie zmieniaj DNS ani hostingu heban.nl.
+Skrypt scripts/test-demo.py służy do testów makiety w Chromium (Python Playwright). Plik AUDYT.md i skrypt scripts/pagespeed.mjs są zachowane jako materiały techniczne poza interfejsem klienta. Próba Google PSI 30.11.2026 nie zwróciła raportu; nie podajemy fikcyjnych punktacji.
 
-Nie udało się utworzyć nowego repozytorium przez dostępne połączenie GitHub. Nie modyfikowano istniejących repozytoriów. Archiwum jest przygotowane do przesłania.
-
-## Pomiary
-
-Próba Google PSI 30.11.2026: brak raportu dla mobile i desktop, więc brak punktacji. Skrypt `node scripts/pagespeed.mjs https://www.heban.nl/` wykonuje oba pomiary i zapisuje wynik JSON (wymaga połączenia z Google; opcjonalnie `PSI_API_KEY`). Można podać adres opublikowanej wersji demonstracyjnej. Cele nie są wynikami.
-
-`test-results.json`: wykonane lokalnie testy Chromium (bez pobierania zewnętrznych zdjęć) na 1440, 390 i 320 px.
-
-## Identyfikacja HEBAN / wersja ujednolicona
-
-Strona główna i wszystkie 10 podstron korzystają z oryginalnego logo przekazanego przez użytkownika (`assets/heban-logo.png`), wspólnego arkusza `assets/site.css`, autorskich ikon SVG dla dziesięciu usług i wspólnego lekkiego skryptu `assets/site.js`. Krótkie animacje wejścia respektują `prefers-reduced-motion`. Liczby i powtarzalne kafelki zastąpiono bardziej redakcyjnym układem; 17 Hot Points na stronie głównej pozostaje dostępnych. Podglądy usług prowadzą również do pełnych stron. Zdjęcia istniejącej witryny pozostają zewnętrzne i są opisane jako ilustracyjne; do wdrożenia produkcyjnego należy je zastąpić zweryfikowanymi, zoptymalizowanymi plikami. Wszystkie strony demo nadal mają `noindex,nofollow`.
+Nie zmieniać działającej strony heban.nl, jej hostingu ani DNS w ramach tej wizualizacji.
