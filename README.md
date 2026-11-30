@@ -29,3 +29,7 @@ Nie udało się utworzyć nowego repozytorium przez dostępne połączenie GitHu
 Próba Google PSI 30.11.2026: brak raportu dla mobile i desktop, więc brak punktacji. Skrypt `node scripts/pagespeed.mjs https://www.heban.nl/` wykonuje oba pomiary i zapisuje wynik JSON (wymaga połączenia z Google; opcjonalnie `PSI_API_KEY`). Można podać adres opublikowanej wersji demonstracyjnej. Cele nie są wynikami.
 
 `test-results.json`: wykonane lokalnie testy Chromium (bez pobierania zewnętrznych zdjęć) na 1440, 390 i 320 px.
+
+## Identyfikacja HEBAN / wersja ujednolicona
+
+Strona główna i wszystkie 10 podstron korzystają z oryginalnego logo przekazanego przez użytkownika (`assets/heban-logo.png`), wspólnego arkusza `assets/site.css`, autorskich ikon SVG dla dziesięciu usług i wspólnego lekkiego skryptu `assets/site.js`. Krótkie animacje wejścia respektują `prefers-reduced-motion`. Liczby i powtarzalne kafelki zastąpiono bardziej redakcyjnym układem; 17 Hot Points na stronie głównej pozostaje dostępnych. Podglądy usług prowadzą również do pełnych stron. Zdjęcia istniejącej witryny pozostają zewnętrzne i są opisane jako ilustracyjne; do wdrożenia produkcyjnego należy je zastąpić zweryfikowanymi, zoptymalizowanymi plikami. Wszystkie strony demo nadal mają `noindex,nofollow`.

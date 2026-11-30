@@ -1,26 +1,32 @@
 [
   {
     "viewport": "1440x1000",
+    "pages_tested": 11,
     "hotspots": 17,
+    "service_icons": 10,
     "overflow": false,
     "js_errors": [],
-    "tests": "point navigation, PL/NL, clean, compare, audit, detail modal, color selection, form simulation",
-    "external_photos": "blocked in test environment; fallback tested"
+    "tests": "local HTML/CSS/logo/JS, service links and CTA query values (static), modals, PL/NL, clean, compare, audit, color selection, form simulation",
+    "external_photos": "blocked; not tested"
   },
   {
     "viewport": "390x844",
+    "pages_tested": 11,
     "hotspots": 17,
+    "service_icons": 10,
     "overflow": false,
     "js_errors": [],
-    "tests": "point navigation, PL/NL, clean, compare, audit, detail modal, color selection, form simulation, mobile navigation",
-    "external_photos": "blocked in test environment; fallback tested"
+    "tests": "local HTML/CSS/logo/JS, service links and CTA query values (static), modals, PL/NL, clean, compare, audit, color selection, form simulation, mobile menu",
+    "external_photos": "blocked; not tested"
   },
   {
     "viewport": "320x700",
+    "pages_tested": 11,
     "hotspots": 17,
+    "service_icons": 10,
     "overflow": false,
     "js_errors": [],
-    "tests": "point navigation, PL/NL, clean, compare, audit, detail modal, color selection, form simulation, mobile navigation",
-    "external_photos": "blocked in test environment; fallback tested"
+    "tests": "local HTML/CSS/logo/JS, service links and CTA query values (static), modals, PL/NL, clean, compare, audit, color selection, form simulation, mobile menu",
+    "external_photos": "blocked; not tested"
   }
 ]
