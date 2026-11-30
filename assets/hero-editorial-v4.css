@@ -1,0 +1,35 @@
+/* HEBAN architectural poster hero — homepage only. */
+.hero.hero-editorial{display:block;position:relative;min-height:0;background:#131413;color:#fff;border-bottom:0;overflow:hidden;isolation:isolate}
+.hero-editorial .hero-editorial__photo{height:clamp(355px,35vw,545px);min-height:0;background:#d7d5cf}
+.hero-editorial .hero-editorial__photo img{object-position:center 30%;transform-origin:50% 35%}
+.hero-editorial .hero-editorial__photo:before{background:#d7d5cf}
+.hero-editorial .hero-editorial__photo:after{top:auto;left:max(28px,calc((100vw - 1240px)/2));right:24px;bottom:120px;color:#53554f;text-align:left}
+.hero-editorial__photo-mark{position:absolute;z-index:2;top:clamp(24px,4vw,60px);right:max(28px,calc((100vw - 1240px)/2));width:clamp(25px,3.8vw,52px);height:auto;color:#f70b16;pointer-events:none}
+.hero-editorial__photo-mark svg{display:block;width:100%;height:auto}
+.hero-editorial__caption{position:absolute;z-index:2;top:clamp(26px,4vw,60px);left:max(28px,calc((100vw - 1240px)/2));padding:8px 11px;background:#131413;color:#fff;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.hero-editorial__panel{position:relative;z-index:3;margin-top:-22px;background:#131413;padding:18px 0 42px}
+.hero-editorial__roof{position:absolute;display:block;width:100%;height:104px;bottom:calc(100% - 1px);left:0;overflow:visible;pointer-events:none}
+.hero-editorial__roof-line{stroke-dasharray:1;stroke-dashoffset:0}
+.hero-editorial__inner{display:grid;grid-template-columns:minmax(0,1.52fr) minmax(0,1fr);align-items:end;gap:clamp(28px,5vw,85px)}
+.hero-editorial__title,.hero-editorial__aside{min-width:0}
+.hero-editorial__eyebrow{font-size:12px;font-weight:700;letter-spacing:.105em;text-transform:uppercase;color:#fff;margin:0 0 14px;display:flex;align-items:center;gap:12px}
+.hero-editorial__eyebrow:before{content:"";height:3px;width:25px;flex-shrink:0;background:#f70b16}
+.hero.hero-editorial h1{font-size:clamp(46px,5.75vw,86px);font-weight:750;line-height:1.04;letter-spacing:-.055em;color:#fff;margin:0;overflow-wrap:normal}
+.hero-editorial__aside{border-left:1px solid #6b6d68;padding:0 0 4px 26px;--reveal-delay:.42s}
+.hero-editorial__aside p{font-size:clamp(15px,1.35vw,19px);line-height:1.65;color:#e5e5e0;margin:0 0 22px;max-width:39ch}
+.hero-editorial__actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px 24px}
+.hero-editorial__actions .btn{min-height:52px;color:#fff;white-space:normal;flex-shrink:0;max-width:100%}
+.hero-editorial__more{display:inline-flex;align-items:center;gap:12px;color:#fff;border-bottom:1px solid #8e8f89;padding-bottom:5px;font-weight:700;font-size:13px;transition:border-color .2s}
+.hero-editorial__more:hover{border-color:#f70b16}
+.hero-editorial .hero-editorial__photo.motion-photo-ready:not(.motion-photo-visible) img{transform:scale(1.06);clip-path:inset(0 0 30% 0)}
+.hero-editorial .hero-editorial__photo.motion-photo-visible img{animation:hebanPosterPhoto 4.2s cubic-bezier(.42,.04,.58,.96) both}
+@keyframes hebanPosterPhoto{from{transform:scale(1.06);clip-path:inset(0 0 30% 0)}to{transform:scale(1);clip-path:inset(0)}}
+.hero-editorial__photo.motion-photo-ready:not(.motion-photo-visible)+.hero-editorial__panel .hero-editorial__roof-line{stroke-dashoffset:1}
+.hero-editorial__photo.motion-photo-visible+.hero-editorial__panel .hero-editorial__roof-line{animation:hebanPosterRoof 5.2s .35s cubic-bezier(.42,.04,.58,.96) both}
+@keyframes hebanPosterRoof{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.hero-editorial__title.site-reveal-ready:not(.site-revealed),.hero-editorial__aside.site-reveal-ready:not(.site-revealed){opacity:.3;transform:translateY(32px)}
+.hero-editorial__title.site-revealed,.hero-editorial__aside.site-revealed{animation:hebanPosterCopy 3.2s cubic-bezier(.42,.04,.58,.96) var(--reveal-delay,0s) both}
+@keyframes hebanPosterCopy{from{opacity:.3;transform:translateY(32px)}to{opacity:1;transform:translateY(0)}}
+@media(min-width:761px) and (max-width:1000px){.hero-editorial__inner{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:26px}.hero.hero-editorial h1{font-size:clamp(40px,5.55vw,58px)}.hero-editorial__aside{padding-left:20px}.hero-editorial__actions{gap:14px}.hero-editorial__roof{height:76px}}
+@media(max-width:760px){.hero-editorial .hero-editorial__photo{height:clamp(232px,69vw,340px);min-height:0}.hero-editorial .hero-editorial__photo img{object-position:center 33%}.hero-editorial .hero-editorial__photo:after{bottom:65px;left:18px}.hero-editorial__photo-mark{top:20px;right:20px;width:29px}.hero-editorial__caption{top:20px;left:18px;font-size:9px;padding:7px 9px}.hero-editorial__panel{margin-top:-11px;padding:12px 0 32px}.hero-editorial__roof{height:54px}.hero-editorial__inner{grid-template-columns:minmax(0,1fr);gap:24px;width:calc(100% - 36px)}.hero-editorial__eyebrow{font-size:10px;letter-spacing:.065em;margin-bottom:13px;gap:9px}.hero-editorial__eyebrow:before{width:18px}.hero.hero-editorial h1{font-size:clamp(34px,10.15vw,56px);line-height:1.08;letter-spacing:-.05em}.hero-editorial__aside{padding:18px 0 0;border-left:0;border-top:1px solid #6b6d68;--reveal-delay:0s}.hero-editorial__aside p{font-size:16px;margin-bottom:19px;line-height:1.6}.hero-editorial__actions{gap:15px 20px}.hero-editorial__actions .btn{min-height:49px;max-width:100%;gap:16px;padding:13px 17px}.hero-editorial__more{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.hero-editorial *, .hero-editorial *::before,.hero-editorial *::after{animation:none!important;transition:none!important;opacity:1!important;transform:none!important;clip-path:none!important;stroke-dashoffset:0!important}}
